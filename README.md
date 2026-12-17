@@ -1,74 +1,60 @@
 # eventhorizon
 
-> The point of no return: once you start learning machine learning, there's no going back.
-
-Teaching an AI agent to land a spaceship on the moon with **reinforcement learning**, and learning machine learning by building it myself.
+A reinforcement learning agent that learns to land a spaceship on the moon.
 
 ## The challenge
 
-[LunarLander](https://gymnasium.farama.org/environments/box2d/lunar_lander/) is a small physics game from Gymnasium.
+[LunarLander](https://gymnasium.farama.org/environments/box2d/lunar_lander/) is a physics game from Gymnasium.
 A lander falls toward the moon, and the agent controls its engines to bring it down gently between two flags.
 
 | | |
 |---|---|
-| **What the agent sees** | 8 numbers: position, speed, angle, angular speed, and whether each leg touches the ground |
-| **What the agent can do** | 4 actions: do nothing, fire left engine, fire main engine, fire right engine |
-| **How it's scored** | Points for moving toward the pad and landing softly, penalties for crashing, tilting and using fuel |
+| **Observation** | 8 numbers: position, speed, angle, angular speed, and whether each leg touches the ground |
+| **Actions** | 4: do nothing, fire left engine, fire main engine, fire right engine |
+| **Reward** | Points for moving toward the pad and landing softly, penalties for crashing, tilting and using fuel |
 
 ## Goal
 
-Train an agent that **solves** `LunarLander-v3`: an average score of **200 or more over 100 episodes**.
-
-## Rules I follow
-
-- I write every line of code myself.
-- I understand *why* something works before moving on.
-- Every experiment gets written down: what I changed, what happened, what I learned.
+Solve `LunarLander-v3`: an average score of **200 or more over 100 episodes**.
 
 ## Roadmap
 
-The work is split into milestones. Each one is a set of GitHub issues: open them in order.
-
-| # | Milestone | What I'll be able to do |
+| # | Milestone | Outcome |
 |---|---|---|
-| 0 | Foundations | Explain the core ideas of reinforcement learning |
-| 1 | Setup & first contact | Run LunarLander and understand what the agent sees |
-| 2 | First trained agent | Train, evaluate, save and watch a PPO agent that lands |
-| 3 | Experiments | Compare algorithms and settings like a scientist |
-| 4 | Going deeper | Build the algorithms myself, without a library |
+| 0 | Foundations | Core reinforcement learning concepts |
+| 1 | Setup & first contact | Environment running, observations and rewards understood |
+| 2 | First trained agent | A PPO agent trained, evaluated, saved and recorded |
+| 3 | Experiments | Algorithms and settings compared |
+| 4 | Going deeper | Algorithms implemented from scratch |
+
+Each milestone is tracked as GitHub issues.
 
 ## Algorithms
 
-- **PPO**: main algorithm (stable, beginner-friendly)
-- **DQN**: to compare against PPO
-- **A2C**: simpler, faster, less stable
-- **SAC / TD3**: for the continuous version of LunarLander
-- **Q-learning (table)** and **REINFORCE**: the basics, to understand how it all works inside
+- **PPO**: main algorithm
+- **DQN**: value-based comparison
+- **A2C**: simpler actor-critic baseline
+- **SAC / TD3**: continuous version of LunarLander
+- **Q-learning** and **REINFORCE**: from-scratch implementations
 
 ## Tools
 
-- [Gymnasium](https://gymnasium.farama.org/): the LunarLander environment
-- [Stable-Baselines3](https://stable-baselines3.readthedocs.io/): ready-made RL algorithms
-- [TensorBoard](https://www.tensorflow.org/tensorboard): watching training progress
-- [PyTorch](https://pytorch.org/): for building algorithms from scratch
+- [Gymnasium](https://gymnasium.farama.org/): environment
+- [Stable-Baselines3](https://stable-baselines3.readthedocs.io/): RL algorithms
+- [TensorBoard](https://www.tensorflow.org/tensorboard): training metrics
+- [PyTorch](https://pytorch.org/): from-scratch implementations
 
 ## Resources
 
-- [Hugging Face Deep RL Course](https://huggingface.co/learn/deep-rl-course): Unit 1 is LunarLander
+- [Hugging Face Deep RL Course](https://huggingface.co/learn/deep-rl-course)
 - [Stable-Baselines3: RL Tips and Tricks](https://stable-baselines3.readthedocs.io/en/master/guide/rl_tips.html)
-- [RL Baselines3 Zoo](https://github.com/DLR-RM/rl-baselines3-zoo): tuned settings
-- [OpenAI Spinning Up](https://spinningup.openai.com/): how the algorithms work
-- [Sutton & Barto: Reinforcement Learning, An Introduction](http://incompleteideas.net/book/the-book-2nd.html): free book
+- [RL Baselines3 Zoo](https://github.com/DLR-RM/rl-baselines3-zoo)
+- [OpenAI Spinning Up](https://spinningup.openai.com/)
+- [Sutton & Barto: Reinforcement Learning, An Introduction](http://incompleteideas.net/book/the-book-2nd.html)
 
 ## Results
 
-| Algorithm | Timesteps | Mean reward (100 episodes) | Solved? |
+| Algorithm | Timesteps | Mean reward (100 episodes) | Solved |
 |---|---|---|---|
 | Random agent | | | No |
 | PPO | | | |
-
-## Learning log
-
-| Date | What I did | Best mean reward | What I learned |
-|---|---|---|---|
-| | | | |
