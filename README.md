@@ -1,4 +1,4 @@
-# EventHorizon
+# eventhorizon
 
 > The point of no return: once you start learning machine learning, there's no going back.
 
