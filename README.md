@@ -1,6 +1,6 @@
-# Lunarlander
+# EventHorizon
 
-> Working name — a better one is coming.
+> The point of no return: once you start learning machine learning, there's no going back.
 
 Teaching an AI agent to land a spaceship on the moon using **reinforcement learning** — and learning machine learning along the way.
 
