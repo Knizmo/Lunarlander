@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project outputs: keep large training files out of the repo
+models/
+logs/
+videos/
+tensorboard/
+*.zip
